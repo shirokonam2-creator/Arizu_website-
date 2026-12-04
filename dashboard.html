@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07152f"><title>Dashboard — ARIZUBOT</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .dash-wrap{width:min(1000px,calc(100% - 36px));margin:55px auto}
+    .dash-panel{padding:26px;border:1px solid rgba(157,195,255,.18);border-radius:18px;background:rgba(7,24,55,.88)}
+    .guild-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:20px}
+    .guild{padding:15px;border:1px solid rgba(157,195,255,.18);border-radius:12px;background:#ffffff08}
+    .guild img{width:36px;height:36px;border-radius:50%;vertical-align:middle;margin-right:10px}
+    .muted{color:#b4c4e3;font-size:13px;line-height:1.7}
+    .dash-actions{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+    #logout{border:1px solid rgba(157,195,255,.3);background:#ffffff0b;color:white;border-radius:10px;padding:10px 15px}
+  </style>
+</head>
+<body class="inner-page">
+  <header class="site-header inner-header">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span><span>ARIZU<span class="brand-light">BOT</span></span></a>
+    <button id="logout">Đăng xuất</button>
+  </header>
+  <main class="dash-wrap">
+    <section class="dash-panel">
+      <div class="dash-actions"><div><span class="section-kicker">ARIZU CONTROL PANEL</span><h1>Dashboard</h1></div></div>
+      <p class="muted" id="welcome">Đang tải thông tin tài khoản...</p>
+      <h2>Máy chủ Discord</h2>
+      <p class="muted">Danh sách chỉ hiển thị server bạn là chủ sở hữu hoặc có quyền Manage Server.</p>
+      <div id="guilds" class="guild-list"><p class="muted">Đang tải danh sách server...</p></div>
+    </section>
+  </main>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

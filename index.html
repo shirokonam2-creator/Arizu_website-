@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07152f">
+  <meta name="description" content="ArizuBot - Quản lý Discord bot, âm nhạc và máy chủ trong một dashboard.">
+  <title>ARIZUBOT — Discord Bot Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="ArizuBot trang chủ">
+      <span class="brand-mark">A</span><span>ARIZU<span class="brand-light">BOT</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="index.html">Trang chủ</a>
+      <a href="#features">Tính năng</a>
+      <a href="#how-it-works">Cách hoạt động</a>
+      <a href="#about">Thông tin</a>
+      <a class="nav-login" href="login.html">Đăng nhập Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> DISCORD BOT MANAGEMENT PLATFORM</div>
+        <h1>Quản lý Discord bot<br><span>theo cách của bạn.</span></h1>
+        <p class="hero-description">Điều khiển âm nhạc, quản lý máy chủ và thiết lập bot riêng trong một giao diện ArizuBot duy nhất.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="login.html">Bắt đầu ngay <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#features">Khám phá tính năng</a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✦</span> Một dashboard — nhiều công cụ quản lý Discord.</div>
+      </div>
+
+      <div class="hero-card">
+        <div class="card-topline">
+          <span class="window-dots"><i></i><i></i><i></i></span>
+          <span class="card-label">ARIZU CONTROL</span>
+          <span class="live-label"><b></b> DASHBOARD</span>
+        </div>
+        <div class="bot-preview">
+          <div class="bot-avatar">A</div>
+          <div><strong>ArizuBot</strong><span>Discord management</span></div>
+          <span class="preview-pill">V1</span>
+        </div>
+        <div class="preview-divider"></div>
+        <div class="preview-stats">
+          <div><span class="stat-icon">♫</span><strong>Music</strong><small>Điều khiển nhạc</small></div>
+          <div><span class="stat-icon">⌘</span><strong>Servers</strong><small>Quản lý máy chủ</small></div>
+          <div><span class="stat-icon">⚙</span><strong>Settings</strong><small>Thiết lập bot</small></div>
+        </div>
+        <div class="preview-footer"><span><i></i> Giao diện xem trước</span><span>ARIZU SYSTEM</span></div>
+      </div>
+    </section>
+
+    <section class="feature-section section-wrap" id="features">
+      <div class="section-heading">
+        <span class="section-kicker">WHAT YOU CAN DO</span>
+        <h2>Mọi thứ cần thiết, <span>ở một nơi.</span></h2>
+        <p>Các nhóm tính năng dự kiến của hệ thống ArizuBot.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">♫</div><h3>Điều khiển âm nhạc</h3><p>Phát, dừng, bỏ qua, quay lại, lặp lại và xáo trộn danh sách nhạc.</p></article>
+        <article class="feature-card"><div class="feature-icon">◈</div><h3>Quản lý máy chủ</h3><p>Xem danh sách server Discord và quản lý bot theo quyền được cấp.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌘</div><h3>Quản lý nhiều bot</h3><p>Dự kiến hỗ trợ kết nối tối đa 3 bot riêng cho mỗi tài khoản.</p></article>
+        <article class="feature-card"><div class="feature-icon">⚙</div><h3>Thiết lập linh hoạt</h3><p>Quản lý avatar, thiết lập AFK và các tùy chọn của bot.</p></article>
+      </div>
+    </section>
+
+    <section class="how-section section-wrap" id="how-it-works">
+      <div class="section-heading"><span class="section-kicker">GET STARTED</span><h2>Bắt đầu với <span>ArizuBot.</span></h2></div>
+      <div class="steps">
+        <div class="step"><span>01</span><div><h3>Đăng nhập Discord</h3><p>Xác thực tài khoản qua Discord OAuth2 khi backend được cấu hình.</p></div></div>
+        <div class="step"><span>02</span><div><h3>Chọn máy chủ hoặc bot</h3><p>Chọn server bạn có quyền quản lý hoặc kết nối bot riêng.</p></div></div>
+        <div class="step"><span>03</span><div><h3>Quản lý trên Dashboard</h3><p>Sử dụng các công cụ tương ứng với quyền truy cập của bạn.</p></div></div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-panel">
+        <div><span class="section-kicker">ABOUT ARIZUBOT</span><h2>Một nền tảng được xây dựng<br><span>cho cộng đồng Discord.</span></h2>
+          <p>ArizuBot đang được phát triển theo từng giai đoạn. Trang chủ đã có giao diện; đăng nhập Discord, điều khiển bot và lưu cấu hình sẽ được kết nối ở phần backend.</p>
+        </div>
+        <a class="button button-primary" href="login.html">Đi đến đăng nhập <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">A</span><span>ARIZU<span class="brand-light">BOT</span></span></a>
+    <span>© <span id="year"></span> ArizuBot. Discord bot management.</span>
+    <a href="#top">Lên đầu trang ↑</a>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
